@@ -1,2 +1,2 @@
 # alkhaleejia-site
-https://alkhaleejia.com
+https://www.alkhaleejia.com
